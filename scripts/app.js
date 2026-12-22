@@ -127,6 +127,12 @@
       link.classList.toggle('is-active', link.dataset.page === activePage);
     });
 
+    if (activePage !== 'services') {
+      document.querySelectorAll('#persistent-portals-strip .portal-item').forEach((item) => {
+        item.classList.remove('is-active');
+      });
+    }
+
     if (pushHash) {
       const nextHash = activePage === 'home' ? '#home' : `#${activePage}`;
       if (window.location.hash !== nextHash) {
@@ -329,6 +335,9 @@
     document.getElementById('service-kicker').textContent = info.category;
     document.getElementById('service-title').textContent = info.title;
     document.getElementById('service-desc').textContent = info.desc;
+    document.querySelectorAll('#persistent-portals-strip .portal-item').forEach((item) => {
+      item.classList.toggle('is-active', item.dataset.serviceTab === portalKey);
+    });
     navigateTo('services');
   }
 
