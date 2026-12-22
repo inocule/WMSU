@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Western Mindanao State University | Zamboanga City</title>
+  <meta name="description" content="Official institutional web experience for Western Mindanao State University (WMSU) in Zamboanga City: A Smart Research University by 2040." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Reusable Official WMSU Seal Symbol -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="wmsu-seal" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="57" fill="#FFFFFF" stroke="#8C001A" stroke-width="3"/>
+      <circle cx="60" cy="60" r="51" fill="#8C001A"/>
+      <circle cx="60" cy="60" r="35" fill="#FFFFFF"/>
+      <defs>
+        <path id="sealTopArc" d="M 16,60 A 44,44 0 1,1 104,60"/>
+        <path id="sealBotArc" d="M 18,66 A 43,43 0 0,0 102,66"/>
+      </defs>
+      <text fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="7.8" font-weight="700" letter-spacing="1">
+        <textPath href="#sealTopArc" startOffset="50%" text-anchor="middle">WESTERN MINDANAO STATE UNIVERSITY</textPath>
+      </text>
+      <text fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="7.2" font-weight="700" letter-spacing="1">
+        <textPath href="#sealBotArc" startOffset="50%" text-anchor="middle">1904 | ZAMBOANGA CITY</textPath>
+      </text>
+      <path d="M60 28 C56 33, 56 37, 60 39 C64 37, 64 33, 60 28 Z" fill="#A97B23" stroke="#8C001A" stroke-width="1"/>
+      <rect x="57" y="40" width="6" height="17" rx="1" fill="#8C001A"/>
+      <path d="M44 47 Q52 44 60 48 Q68 44 76 47 L76 61 Q68 58 60 62 Q52 58 44 61 Z" fill="none" stroke="#8C001A" stroke-width="1.8"/>
+      <path d="M41 38 Q37 54 49 67 M79 38 Q83 54 71 67" fill="none" stroke="#8C001A" stroke-width="2" stroke-linecap="round"/>
+      <path d="M34 65 Q47 72 60 68 Q73 72 86 65 Q78 78 60 76 Q42 78 34 65 Z" fill="#8C001A"/>
+      <circle cx="60" cy="65" r="3" fill="#8C001A"/>
+    </symbol>
+  </svg>
+
+  <!-- =================================================================== -->
+  <!-- DUAL-TIER INSTITUTIONAL HEADER (DLSU + Columbia Architecture)        -->
+  <!-- =================================================================== -->
+  <header id="site-header" class="site-header">
+    <!-- Tier 1: Solid WMSU Deep Crimson Utility Bar -->
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <div class="utility-group">
+          <button type="button" class="utility-link" data-page="student-life">Campus Life</button>
+          <button type="button" class="utility-link" data-page="events">Academic Calendar</button>
+          <button type="button" class="utility-link" data-page="academics">Degree Finder</button>
+          <button type="button" class="utility-link" data-gov-tab="transparency">Transparency Seal</button>
+        </div>
+        <div class="utility-group">
+          <button type="button" class="utility-link" data-service-tab="mywmsu">MyWMSU</button>
+          <button type="button" class="utility-link" data-page="careers">Careers</button>
+          <button type="button" class="utility-link" data-page="contact">Directory</button>
+          <button type="button" class="utility-cta" data-page="admissions">Apply Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tier 2: Primary Navigation Bar -->
+    <div class="primary-nav-bar">
+      <div class="container nav-inner">
+        <button type="button" class="brand-lockup" data-page="home" aria-label="Western Mindanao State University Home">
+          <svg class="brand-seal" aria-hidden="true"><use href="#wmsu-seal"/></svg>
+          <span class="brand-text">
+            <span class="brand-name">Western Mindanao State University</span>
+            <span class="brand-motto">A Smart Research University by 2040</span>
+          </span>
+        </button>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <div class="nav-dropdown">
+            <button type="button" class="nav-item nav-dropdown-trigger" data-dropdown-toggle="dd-academics" aria-expanded="false" aria-haspopup="true">
+              <span>Academics</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div id="dd-academics" class="nav-dropdown-menu" role="menu">
+              <button type="button" class="nav-dropdown-link is-featured" data-page="academics" role="menuitem">All 17 Academic Colleges</button>
+              <button type="button" class="nav-dropdown-link" data-college="ccs" role="menuitem">College of Computing Studies</button>
+              <button type="button" class="nav-dropdown-link" data-college="coe" role="menuitem">College of Engineering</button>
+              <button type="button" class="nav-dropdown-link" data-college="com" role="menuitem">College of Medicine</button>
+              <button type="button" class="nav-dropdown-link" data-college="con" role="menuitem">College of Nursing</button>
+              <button type="button" class="nav-dropdown-link" data-college="col" role="menuitem">College of Law</button>
+              <button type="button" class="nav-dropdown-link" data-college="cte" role="menuitem">College of Teacher Education</button>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button type="button" class="nav-item nav-dropdown-trigger" data-dropdown-toggle="dd-admissions" aria-expanded="false" aria-haspopup="true">
+              <span>Admissions</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div id="dd-admissions" class="nav-dropdown-menu" role="menu">
+              <button type="button" class="nav-dropdown-link is-featured" data-page="admissions" role="menuitem">Admission Guidelines &amp; CET</button>
+              <button type="button" class="nav-dropdown-link" data-service-tab="freshman" role="menuitem">Freshman Pre-Admission</button>
+              <button type="button" class="nav-dropdown-link" data-service-tab="graduate" role="menuitem">Graduate Pre-Admission</button>
+              <button type="button" class="nav-dropdown-link" data-service-tab="registration" role="menuitem">Online Registration</button>
+              <button type="button" class="nav-dropdown-link" data-page="events" role="menuitem">Academic Calendar</button>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button type="button" class="nav-item nav-dropdown-trigger" data-dropdown-toggle="dd-research" aria-expanded="false" aria-haspopup="true">
+              <span>Research</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div id="dd-research" class="nav-dropdown-menu" role="menu">
+              <button type="button" class="nav-dropdown-link is-featured" data-page="research" role="menuitem">Research &amp; Internationalization</button>
+              <button type="button" class="nav-dropdown-link" data-article="3" role="menuitem">THE Impact Rankings 2026</button>
+              <button type="button" class="nav-dropdown-link" data-article="0" role="menuitem">ISLA Project Extension Clinic</button>
+              <button type="button" class="nav-dropdown-link" data-page="news" role="menuitem">University Newsroom</button>
+            </div>
+          </div>
+
+          <button type="button" class="nav-item" data-page="student-life">Campus Life</button>
+
+          <div class="nav-dropdown">
+            <button type="button" class="nav-item nav-dropdown-trigger" data-dropdown-toggle="dd-governance" aria-expanded="false" aria-haspopup="true">
+              <span>Governance</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div id="dd-governance" class="nav-dropdown-menu" role="menu">
+              <button type="button" class="nav-dropdown-link is-featured" data-gov-tab="transparency" role="menuitem">Philippine Transparency Seal</button>
+              <button type="button" class="nav-dropdown-link" data-gov-tab="bac" role="menuitem">BAC &amp; Procurement Notices</button>
+              <button type="button" class="nav-dropdown-link" data-gov-tab="charter" role="menuitem">Citizen's Charter (ARTA)</button>
+              <button type="button" class="nav-dropdown-link" data-gov-tab="foi" role="menuitem">Freedom of Information (FOI)</button>
+              <button type="button" class="nav-dropdown-link" data-page="administration" role="menuitem">University Administration</button>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button type="button" class="nav-item nav-dropdown-trigger" data-dropdown-toggle="dd-about" aria-expanded="false" aria-haspopup="true">
+              <span>About</span>
+              <svg class="nav-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div id="dd-about" class="nav-dropdown-menu nav-dropdown-menu-right" role="menu">
+              <button type="button" class="nav-dropdown-link is-featured" data-page="about" role="menuitem">About WMSU (Est. 1904)</button>
+              <button type="button" class="nav-dropdown-link" data-page="administration" role="menuitem">Office of the President</button>
+              <button type="button" class="nav-dropdown-link" data-page="careers" role="menuitem">Careers at WMSU</button>
+              <button type="button" class="nav-dropdown-link" data-page="contact" role="menuitem">Contact &amp; Campus Directory</button>
+            </div>
+          </div>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" id="search-trigger" class="icon-btn" aria-label="Search WMSU">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/>
+            </svg>
+          </button>
+          <button type="button" id="menu-trigger" class="menu-btn" aria-expanded="false" aria-controls="menu-overlay">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6h18M3 12h18M3 18h18"/>
+            </svg>
+            <span>Menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Institutional Navigation Overlay -->
+  <div id="menu-overlay" class="menu-overlay" role="dialog" aria-modal="true" aria-label="University Navigation Menu">
+    <div class="container menu-overlay-inner">
+      <div class="menu-overlay-head">
+        <button type="button" class="brand-lockup" data-page="home">
+          <svg class="brand-seal" aria-hidden="true"><use href="#wmsu-seal"/></svg>
+          <span class="brand-text">
+            <span class="brand-name" style="color:#FFFFFF;">Western Mindanao State University</span>
+            <span class="brand-motto" style="color:#C7C3BA;">Normal Road, Baliwasan, Zamboanga City</span>
+          </span>
+        </button>
+        <button type="button" id="menu-close" class="menu-close-btn">Close</button>
+      </div>
+
+      <div class="menu-grid">
+        <nav class="menu-primary-list" aria-label="Main Sections">
+          <button type="button" class="menu-primary-link" data-page="home">Home</button>
+          <button type="button" class="menu-primary-link" data-page="academics">Academics &amp; Colleges</button>
+          <button type="button" class="menu-primary-link" data-page="admissions">Admissions</button>
+          <button type="button" class="menu-primary-link" data-page="research">Research &amp; Impact</button>
+          <button type="button" class="menu-primary-link" data-page="student-life">Campus Life</button>
+          <button type="button" class="menu-primary-link" data-page="news">University News</button>
+          <button type="button" class="menu-primary-link" data-page="about">About WMSU</button>
+        </nav>
+
+        <div>
+          <h2 class="menu-col-title">Portals &amp; Services</h2>
+          <ul class="menu-sub-list">
+            <li><button type="button" class="menu-sub-link" data-service-tab="mywmsu">MyWMSU Unified Portal</button></li>
+            <li><button type="button" class="menu-sub-link" data-service-tab="freshman">Freshman Pre-Admission</button></li>
+            <li><button type="button" class="menu-sub-link" data-service-tab="graduate">Graduate Pre-Admission</button></li>
+            <li><button type="button" class="menu-sub-link" data-service-tab="registration">Online Registration</button></li>
+            <li><button type="button" class="menu-sub-link" data-service-tab="advising">Online Advising</button></li>
+            <li><button type="button" class="menu-sub-link" data-service-tab="enlistment">Online Enlistment</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="menu-col-title">Governance &amp; Information</h2>
+          <ul class="menu-sub-list">
+            <li><button type="button" class="menu-sub-link" data-page="administration">University Administration</button></li>
+            <li><button type="button" class="menu-sub-link" data-gov-tab="transparency">Philippine Transparency Seal</button></li>
+            <li><button type="button" class="menu-sub-link" data-gov-tab="bac">BAC &amp; Procurement Notices</button></li>
+            <li><button type="button" class="menu-sub-link" data-gov-tab="charter">Citizen's Charter (ARTA)</button></li>
+            <li><button type="button" class="menu-sub-link" data-gov-tab="foi">Freedom of Information (FOI)</button></li>
+            <li><button type="button" class="menu-sub-link" data-page="events">Events &amp; Academic Calendar</button></li>
+            <li><button type="button" class="menu-sub-link" data-page="careers">Careers at WMSU</button></li>
+            <li><button type="button" class="menu-sub-link" data-page="contact">Contact &amp; Directory</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- MAIN CONTENT VIEWS                                                   -->
+  <!-- =================================================================== -->
+  <div id="main-content">
+
+    <!-- ==================== HOMEPAGE ==================== -->
+    <main id="view-home" class="page-view">
+
+      <!-- 1. Editorial Hero Section -->
+      <section class="hero" aria-label="University Highlights">
+        <div id="hero-parallax" class="hero-media">
+          <img src="assets/images/hero-campus.jpg" alt="Western Mindanao State University main campus administration building in Zamboanga City at golden hour" />
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+          <div class="hero-grid">
+            <div>
+              <div class="hero-kicker">
+                <span class="hero-kicker-rule" aria-hidden="true"></span>
+                <span>Est. 1904 | Zamboanga City, Philippines</span>
+              </div>
+              <h1 class="display-title">A Smart Research University by 2040</h1>
+              <p class="hero-lead">
+                Advancing globally benchmarked instruction, sustainable scientific research, and peace-building across Western Mindanao through inclusive public higher education.
+              </p>
+              <div class="hero-actions">
+                <button type="button" class="btn btn-primary" data-page="admissions">Apply for Admission</button>
+                <button type="button" class="btn btn-outline-light" data-page="academics">Explore Colleges</button>
+              </div>
+            </div>
+
+            <div class="hero-meta-box">
+              <div class="hero-meta-label">ISO 9001:2015 Certified</div>
+              <div>Normal Road, Baliwasan, Zamboanga City</div>
+              <div>THE Impact Rankings 2026 Debut | QS Stars 3-Star Rated</div>
+              <div class="hero-quick-jump">
+                <label for="hero-quick-select" class="hero-meta-label" style="display:block;margin-top:1rem;">Quick Gateway</label>
+                <select id="hero-quick-select" class="editorial-select editorial-select-dark" aria-label="Quick Gateway Navigation">
+                  <option value="">I am looking for...</option>
+                  <option value="page:admissions">Freshman &amp; CET Admissions</option>
+                  <option value="service:mywmsu">MyWMSU Student &amp; Faculty Portal</option>
+                  <option value="page:academics">Academic Colleges &amp; Degrees</option>
+                  <option value="gov:bac">BAC Procurement &amp; Bidding Notices</option>
+                  <option value="gov:transparency">Philippine Transparency Seal</option>
+                  <option value="page:contact">Campus Directory &amp; Trunklines</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Edge-to-Edge 3-Column Feature Strip (DLSU Pattern) -->
+      <section class="feature-strip" aria-label="Featured University Gateways">
+        <button type="button" class="feature-tile" data-page="admissions">
+          <img src="assets/images/campus-students.jpg" alt="WMSU students collaborating outdoors on campus" />
+          <div class="feature-tile-scrim" aria-hidden="true"></div>
+          <div class="feature-tile-content">
+            <h2 class="feature-tile-title">Admissions &amp; Scholarships</h2>
+            <span class="feature-tile-cta">Entrance Testing &amp; Enrollment</span>
+          </div>
+        </button>
+
+        <button type="button" class="feature-tile" data-page="academics">
+          <img src="assets/images/campus-courtyard.jpg" alt="WMSU classical campus courtyard and colonnade" />
+          <div class="feature-tile-scrim" aria-hidden="true"></div>
+          <div class="feature-tile-content">
+            <h2 class="feature-tile-title">17 Academic Colleges</h2>
+            <span class="feature-tile-cta">Undergraduate &amp; Graduate Degrees</span>
+          </div>
+        </button>
+
+        <button type="button" class="feature-tile" data-page="student-life">
+          <img src="assets/images/campus-library.jpg" alt="WMSU University Library sunlit reading room" />
+          <div class="feature-tile-scrim" aria-hidden="true"></div>
+          <div class="feature-tile-content">
+            <h2 class="feature-tile-title">The University Libraries</h2>
+            <span class="feature-tile-cta">Campus Life &amp; Learning Spaces</span>
+          </div>
+        </button>
+      </section>
+
+      <!-- 3. University Newsroom & Official Notices -->
+      <section class="section section-warm" aria-labelledby="newsroom-heading">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="eyebrow">University Newsroom</span>
+              <h2 id="newsroom-heading" class="section-title">Latest News &amp; Announcements</h2>
+            </div>
+            <button type="button" class="btn-quiet" data-page="news">View all news stories</button>
+          </div>
+
+          <div class="news-layout reveal">
+            <article id="home-news-featured" class="news-featured"></article>
+            <div id="home-news-list" class="news-list"></div>
+          </div>
+
+          <!-- Official Notices Ledger -->
+          <div class="notices-toolbar reveal">
+            <span class="eyebrow" style="margin:0;">Official University Notices</span>
+            <div class="select-field">
+              <label for="notices-filter-select" class="sr-only">Filter official notices</label>
+              <select id="notices-filter-select" class="editorial-select">
+                <option value="all">View: All Official Notices</option>
+                <option value="bac">View: BAC Procurement Notices Only</option>
+                <option value="advisories">View: University Advisories Only</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="notices-grid" class="notices-grid reveal">
+            <div id="notices-col-bac">
+              <div class="notice-col-head">
+                <h3 class="notice-col-title">BAC Procurement Notices</h3>
+                <button type="button" class="btn-quiet" data-gov-tab="bac">BAC Archive</button>
+              </div>
+              <button type="button" class="notice-item" data-gov-tab="bac">
+                <div>
+                  <span class="notice-tag">Ref: 26-02-043 | PMR</span>
+                  <div class="notice-title">FY 2026 1st Semester Procurement Monitoring Report (PMR)</div>
+                  <div class="notice-date">Submitted July 2026 | Bids &amp; Awards Committee</div>
+                </div>
+              </button>
+              <button type="button" class="notice-item" data-gov-tab="bac">
+                <div>
+                  <span class="notice-tag">RA 12009 | APP</span>
+                  <div class="notice-title">Updated Annual Procurement Plan (APP) under Republic Act No. 12009</div>
+                  <div class="notice-date">Posted March 2026 | Transparency Compliance</div>
+                </div>
+              </button>
+              <button type="button" class="notice-item" data-gov-tab="bac">
+                <div>
+                  <span class="notice-tag">Public Bidding</span>
+                  <div class="notice-title">Invitations to Bid, Supplemental Bid Bulletins, NOA, and Notices to Proceed</div>
+                  <div class="notice-date">Infrastructure, Goods, and Consulting Services</div>
+                </div>
+              </button>
+            </div>
+
+            <div id="notices-col-advisories">
+              <div class="notice-col-head">
+                <h3 class="notice-col-title">University Advisories</h3>
+                <button type="button" class="btn-quiet" data-page="events">Academic Calendar</button>
+              </div>
+              <button type="button" class="notice-item" data-page="student-life">
+                <div>
+                  <span class="notice-tag">Student Advisory | June 18, 2026</span>
+                  <div class="notice-title">Guidelines on Mandatory Randomized Drug Testing for Students</div>
+                  <div class="notice-date">Office of Student Affairs and Services</div>
+                </div>
+              </button>
+              <button type="button" class="notice-item" data-gov-tab="charter">
+                <div>
+                  <span class="notice-tag">ARTA Compliance</span>
+                  <div class="notice-title">Anti-Red Tape Authority (ARTA) and Ease of Doing Business Orientation</div>
+                  <div class="notice-date">Institutional Quality and Governance</div>
+                </div>
+              </button>
+              <button type="button" class="notice-item" data-page="admissions">
+                <div>
+                  <span class="notice-tag">Registrar &amp; Admissions</span>
+                  <div class="notice-title">Academic Calendar, Pre-Admission, and Online Enlistment Schedules</div>
+                  <div class="notice-date">Office of the University Registrar</div>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Academic Offerings & Searchable College Index -->
+      <section class="section" aria-labelledby="academics-heading">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="eyebrow">Academic Units</span>
+              <h2 id="academics-heading" class="section-title">Colleges &amp; Degree Programs</h2>
+              <p class="section-lead">Explore 17 academic colleges across engineering, computing, health sciences, teacher education, law, governance, agriculture, and forestry.</p>
+            </div>
+            <button type="button" class="btn btn-outline-dark" data-page="academics">Full Academics Directory</button>
+          </div>
+
+          <div class="filter-bar filter-bar-dropdowns reveal">
+            <div class="dropdown-controls">
+              <div class="select-field">
+                <label for="home-cluster-select" class="select-label">Discipline Cluster</label>
+                <select id="home-cluster-select" class="editorial-select">
+                  <option value="All">All Disciplines (17 Colleges)</option>
+                  <option value="Computing & Engineering">Computing &amp; Engineering</option>
+                  <option value="Health & Medicine">Health &amp; Medicine</option>
+                  <option value="Education & Humanities">Education &amp; Humanities</option>
+                  <option value="Law & Governance">Law &amp; Governance</option>
+                  <option value="Agriculture & Forestry">Agriculture &amp; Forestry</option>
+                </select>
+              </div>
+
+              <div class="select-field">
+                <label for="home-college-jump" class="select-label">Direct College Jump</label>
+                <select id="home-college-jump" class="editorial-select">
+                  <option value="">Select a college to open...</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="select-field select-field-search">
+              <label for="home-college-search" class="select-label">Keyword Filter</label>
+              <input id="home-college-search" class="search-input" type="search" placeholder="Filter by college or degree (e.g. BSIT, Nursing)..." />
+            </div>
+          </div>
+
+          <div id="home-colleges-grid" class="college-grid reveal"></div>
+        </div>
+      </section>
+
+      <!-- 5. Research & Institutional Impact Band (Dark Editorial Split) -->
+      <section class="section section-dark" aria-labelledby="research-heading">
+        <div class="container">
+          <div class="research-split reveal">
+            <div>
+              <span class="eyebrow eyebrow-light">Global Benchmarking &amp; Research</span>
+              <h2 id="research-heading" class="section-title section-title-light">Research for Western Mindanao and Beyond</h2>
+              <p class="section-lead" style="color:var(--text-on-dark-muted);">
+                Guided by its mandate to become a Smart Research University by 2040, WMSU leads applied scientific research, extension clinics across Zamboanga Peninsula and BASULTA, and international academic linkages.
+              </p>
+
+              <div class="research-metrics">
+                <div>
+                  <div class="research-metric-value">THE 2026</div>
+                  <div class="research-metric-label">Institutional debut in the Times Higher Education Impact Rankings aligned with UN SDGs.</div>
+                </div>
+                <div>
+                  <div class="research-metric-value">3-Star QS</div>
+                  <div class="research-metric-label">Overall QS Stars University Rating affirming teaching, facilities, employability, and inclusiveness.</div>
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <button type="button" class="btn btn-primary" data-page="research">Explore Research &amp; Rankings</button>
+                <button type="button" class="btn btn-outline-light" data-article="3">Read Ranking Announcement</button>
+              </div>
+            </div>
+
+            <figure class="research-figure">
+              <img src="assets/images/campus-research.jpg" alt="WMSU faculty and researchers examining laboratory samples" loading="lazy" />
+              <figcaption>Applied science, engineering, and community health research across WMSU academic laboratories.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Campus Life & President's Corner -->
+      <section class="section section-warm" aria-labelledby="campus-heading">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <span class="eyebrow">Community &amp; Leadership</span>
+              <h2 id="campus-heading" class="section-title">Campus Life in Zamboanga City</h2>
+            </div>
+            <button type="button" class="btn-quiet" data-page="student-life">Explore Student Affairs</button>
+          </div>
+
+          <div class="campus-mosaic reveal">
+            <div class="campus-photo-card">
+              <img src="assets/images/campus-students.jpg" alt="Students studying and talking together under campus trees" loading="lazy" />
+              <div class="campus-photo-caption">
+                <h3>An Inclusive Scholarly Community</h3>
+                <p>Student organizations, cultural exchange, guidance services, and scholarship programs serving learners across Western Mindanao.</p>
+              </div>
+            </div>
+            <div class="campus-photo-card">
+              <img src="assets/images/campus-library.jpg" alt="Quiet study space inside the university library" loading="lazy" />
+              <div class="campus-photo-caption">
+                <h3>Libraries &amp; Learning Spaces</h3>
+                <p>Quiet reading rooms, digital journal subscriptions, and collaborative academic spaces at Main Campus, Baliwasan.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- President's Corner Editorial Spread -->
+          <div class="president-spread reveal">
+            <div class="president-meta-card">
+              <span class="eyebrow">Executive Leadership</span>
+              <h3 class="president-name">Dr. Ma. Carla A. Ochotorena</h3>
+              <p class="president-role">University President</p>
+              <p class="president-sub">Vice-Chairperson, WMSU Board of Regents</p>
+              <p style="font-size:0.9rem;color:var(--text-secondary);margin:0 0 1.25rem;">
+                Official quarterly reports from the Office of the University President documenting institutional milestones, research outputs, and public service delivery.
+              </p>
+              <button type="button" class="btn btn-outline-dark" data-page="administration">Office of the President</button>
+            </div>
+
+            <div>
+              <span class="eyebrow">President's Corner</span>
+              <h3 class="section-title" style="font-size:2rem;margin-bottom:1.25rem;">Quarterly Accomplishment Reports</h3>
+              <div class="reports-list">
+                <button type="button" class="report-link" data-page="administration">
+                  <span class="report-title">4th Quarter Report 2025</span>
+                  <span class="report-date">Published January 6, 2026</span>
+                </button>
+                <button type="button" class="report-link" data-page="administration">
+                  <span class="report-title">3rd Quarter Report 2025</span>
+                  <span class="report-date">Published January 6, 2026</span>
+                </button>
+                <button type="button" class="report-link" data-page="administration">
+                  <span class="report-title">2nd Quarter Report 2025</span>
+                  <span class="report-date">Published January 6, 2026</span>
+                </button>
+                <button type="button" class="report-link" data-page="administration">
+                  <span class="report-title">1st Quarter Report 2025</span>
+                  <span class="report-date">Published January 6, 2026</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Institutional Services & Portals Strip -->
+      <section aria-label="Online Student and Staff Portals">
+        <div class="portals-strip">
+          <button type="button" class="portal-item portal-item-primary" data-service-tab="mywmsu">
+            <span class="portal-kicker">Unified Login</span>
+            <span class="portal-name">MyWMSU Portal</span>
+          </button>
+          <button type="button" class="portal-item" data-service-tab="freshman">
+            <span class="portal-kicker">Undergraduate</span>
+            <span class="portal-name">Freshman Pre-Admission</span>
+          </button>
+          <button type="button" class="portal-item" data-service-tab="graduate">
+            <span class="portal-kicker">Postgraduate</span>
+            <span class="portal-name">Graduate Pre-Admission</span>
+          </button>
+          <button type="button" class="portal-item" data-service-tab="registration">
+            <span class="portal-kicker">Enrollment</span>
+            <span class="portal-name">Online Registration</span>
+          </button>
+          <button type="button" class="portal-item" data-service-tab="advising">
+            <span class="portal-kicker">Curriculum</span>
+            <span class="portal-name">Online Advising</span>
+          </button>
+          <button type="button" class="portal-item" data-service-tab="enlistment">
+            <span class="portal-kicker">Scheduling</span>
+            <span class="portal-name">Online Enlistment</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== ABOUT PAGE ==================== -->
+    <main id="view-about" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>About WMSU</span>
+          </nav>
+          <span class="eyebrow">Institutional Profile</span>
+          <h1 class="display-title">Western Mindanao State University</h1>
+          <p class="section-lead">Founded in 1904 in Zamboanga City, WMSU is the premier public research university in Western Mindanao, certified to ISO 9001:2015 standards.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col-editorial">
+          <div class="editorial-card">
+            <span class="eyebrow">Vision 2040</span>
+            <h2 class="section-title" style="font-size:2rem;margin-bottom:1rem;">A Smart Research University by 2040</h2>
+            <p>Western Mindanao State University commits to advancing globally competitive instruction, sustainable scientific research, and responsive community extension across the Zamboanga Peninsula and island provinces.</p>
+            <p>Through inclusive public higher education, inter-cultural peace scholarship, and transparent institutional governance, WMSU prepares graduates to lead with competence, integrity, and social responsibility.</p>
+          </div>
+          <div class="editorial-card-warm">
+            <span class="eyebrow">Institutional Facts</span>
+            <div class="program-list">
+              <div class="program-row"><span class="program-title">Founded</span><span class="program-note">1904</span></div>
+              <div class="program-row"><span class="program-title">Main Campus</span><span class="program-note">Normal Road, Baliwasan</span></div>
+              <div class="program-row"><span class="program-title">Quality Standard</span><span class="program-note">ISO 9001:2015 Certified</span></div>
+              <div class="program-row"><span class="program-title">Academic Units</span><span class="program-note">17 Colleges</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== ADMISSIONS PAGE ==================== -->
+    <main id="view-admissions" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Admissions</span>
+          </nav>
+          <span class="eyebrow">Prospective Students</span>
+          <h1 class="display-title">Admissions &amp; Enrollment</h1>
+          <p class="section-lead">Guidelines for incoming freshmen, transferees, and graduate applicants entering Western Mindanao State University.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col-editorial">
+          <div class="editorial-card">
+            <span class="eyebrow">Enrollment Pathway</span>
+            <h2 class="section-title" style="font-size:2rem;margin-bottom:1.25rem;">New Student Admission Steps</h2>
+            <div class="program-list">
+              <div class="program-row">
+                <div>
+                  <div class="program-title">1. WMSU College Entrance Test (CET)</div>
+                  <p style="margin:4px 0 0;font-size:0.9rem;color:var(--text-secondary);">Submit application requirements directly to the Testing and Evaluation Center (TEC) at Main Campus.</p>
+                </div>
+                <span class="program-note">TEC Local 1026</span>
+              </div>
+              <div class="program-row">
+                <div>
+                  <div class="program-title">2. Physical &amp; Medical Examination (PME)</div>
+                  <p style="margin:4px 0 0;font-size:0.9rem;color:var(--text-secondary);">Secure medical clearance from the University Health Center prior to college enrollment.</p>
+                </div>
+                <span class="program-note">Health Center</span>
+              </div>
+              <div class="program-row">
+                <div>
+                  <div class="program-title">3. College Admission &amp; Advising</div>
+                  <p style="margin:4px 0 0;font-size:0.9rem;color:var(--text-secondary);">Present Form 138, Birth Certificate, CET Result, and Good Moral Certificate to your College Admission Office for advising and encoding.</p>
+                </div>
+                <span class="program-note">Admission Local 1025</span>
+              </div>
+              <div class="program-row">
+                <div>
+                  <div class="program-title">4. Registration &amp; COR Issuance</div>
+                  <p style="margin:4px 0 0;font-size:0.9rem;color:var(--text-secondary);">Complete assessment verification (including RA 10931 Free Higher Education coverage where eligible) and secure your Certificate of Registration.</p>
+                </div>
+                <span class="program-note">Registrar Local 1001</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="editorial-card-warm">
+            <span class="eyebrow">Testing &amp; Admissions Contacts</span>
+            <h3 class="section-title" style="font-size:1.6rem;margin-bottom:1rem;">Direct Inquiries</h3>
+            <div class="program-list">
+              <div class="program-row"><span class="program-title">Admission Office</span><span class="program-note">(062) 991-1771 loc. 1025</span></div>
+              <div class="program-row"><span class="program-title">Testing Center (TEC)</span><span class="program-note">tec@wmsu.edu.ph | 0953-843-2342</span></div>
+              <div class="program-row"><span class="program-title">Scholarship Office</span><span class="program-note">(062) 991-1771 loc. 1048</span></div>
+            </div>
+            <div style="margin-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;">
+              <button type="button" class="btn btn-primary" data-service-tab="freshman">Freshman Pre-Admission Portal</button>
+              <button type="button" class="btn btn-outline-dark" data-service-tab="graduate">Graduate Pre-Admission Portal</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== ACADEMICS DIRECTORY PAGE ==================== -->
+    <main id="view-academics" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Academics</span>
+          </nav>
+          <span class="eyebrow">Academic Directory</span>
+          <h1 class="display-title">Colleges &amp; Degree Programs</h1>
+          <p class="section-lead">Browse all 17 colleges of Western Mindanao State University. Select any academic unit to view its overview and listed degree programs.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <span id="acad-count" class="eyebrow" style="margin:0;">17 Academic Units</span>
+            <label for="acad-search" class="sr-only">Search academic directory</label>
+            <input id="acad-search" class="search-input" type="search" placeholder="Search colleges or degree programs..." />
+          </div>
+          <div id="academics-colleges-grid" class="college-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== SINGLE COLLEGE DETAIL PAGE ==================== -->
+    <main id="view-college" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span>
+            <button type="button" data-page="academics">Academics</button><span>/</span>
+            <span id="college-breadcrumb">College</span>
+          </nav>
+          <span id="college-acronym" class="eyebrow">CCS</span>
+          <h1 id="college-title" class="display-title">College of Computing Studies</h1>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col-editorial">
+          <div>
+            <img id="college-hero-img" src="assets/images/campus-research.jpg" alt="College facility" style="width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:2rem;" />
+            <h2 class="section-title" style="font-size:1.9rem;margin-bottom:1rem;">College Overview</h2>
+            <p id="college-overview" style="font-size:1.05rem;color:var(--text-secondary);margin-bottom:2.5rem;"></p>
+            <h3 class="section-title" style="font-size:1.65rem;margin-bottom:1rem;">Degree Programs Offered</h3>
+            <div id="college-programs" class="program-list"></div>
+          </div>
+          <aside class="editorial-card-warm">
+            <span class="eyebrow">Prospective Applicants</span>
+            <h3 class="section-title" style="font-size:1.6rem;margin-bottom:0.75rem;">Ready to Apply?</h3>
+            <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:1.5rem;">Review entrance testing schedules and admission requirements before submitting your application.</p>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+              <button type="button" class="btn btn-primary" data-page="admissions">Admission Guidelines</button>
+              <button type="button" class="btn btn-outline-dark" data-page="academics">Back to All Colleges</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== RESEARCH PAGE ==================== -->
+    <main id="view-research" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Research &amp; Impact</span>
+          </nav>
+          <span class="eyebrow">Global Recognition &amp; Extension</span>
+          <h1 class="display-title">Research &amp; Internationalization</h1>
+          <p class="section-lead">Advancing science, sustainable development, and cross-border academic partnerships from Zamboanga City to the broader ASEAN and global community.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col-editorial">
+          <div class="editorial-card">
+            <span class="eyebrow">Global Benchmarking</span>
+            <h2 class="section-title" style="font-size:2rem;margin-bottom:1rem;">Times Higher Education &amp; QS Stars</h2>
+            <p>WMSU debuted in the <strong>2026 Times Higher Education (THE) Impact Rankings</strong>, recognizing institutional contributions toward the United Nations Sustainable Development Goals (SDGs).</p>
+            <p>In addition, WMSU holds a <strong>3-Star overall rating</strong> under the QS Stars University Rating System, affirming institutional strengths in teaching, facilities, employability, and inclusiveness.</p>
+            <h3 class="section-title" style="font-size:1.5rem;margin:2rem 0 0.75rem;">Regional Extension Impact</h3>
+            <p>Through programs such as the Island Schools Learning Assistance (ISLA) Project in Basilan and agricultural processing collaborations led by the College of Agriculture, WMSU brings research directly into Western Mindanao communities.</p>
+          </div>
+          <figure class="research-figure">
+            <img src="assets/images/campus-research.jpg" alt="WMSU researchers in laboratory" />
+            <figcaption style="color:var(--text-muted);">WMSU research laboratories supporting applied science, engineering, and public health inquiry.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== STUDENT LIFE PAGE ==================== -->
+    <main id="view-student-life" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Campus Life</span>
+          </nav>
+          <span class="eyebrow">Office of Student Affairs &amp; Services</span>
+          <h1 class="display-title">Campus Life at WMSU</h1>
+          <p class="section-lead">Supporting holistic student growth through guidance, scholarships, student organizations, libraries, and wellness services.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col-editorial">
+          <div class="editorial-card">
+            <img src="assets/images/campus-students.jpg" alt="Students on WMSU campus" style="width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:1.5rem;" />
+            <h2 class="section-title" style="font-size:1.9rem;margin-bottom:0.75rem;">Student Support &amp; Community</h2>
+            <p>The Office of Student Affairs and Services (OSAS) coordinates accredited student organizations, scholarship administration, counseling and guidance, and campus wellness advisories across Main Campus and external units.</p>
+          </div>
+          <div class="editorial-card-warm">
+            <span class="eyebrow">Key Student Offices</span>
+            <div class="program-list">
+              <div class="program-row"><span class="program-title">Student Affairs (OSAS)</span><span class="program-note">Local 1029</span></div>
+              <div class="program-row"><span class="program-title">Scholarship Office</span><span class="program-note">Local 1048</span></div>
+              <div class="program-row"><span class="program-title">University Library</span><span class="program-note">Main Campus</span></div>
+              <div class="program-row"><span class="program-title">University Health Center</span><span class="program-note">Medical Clearances</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== ADMINISTRATION PAGE ==================== -->
+    <main id="view-administration" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Administration</span>
+          </nav>
+          <span class="eyebrow">Executive Leadership</span>
+          <h1 class="display-title">University Administration</h1>
+          <p class="section-lead">Office of the University President, Board of Regents, and official quarterly accomplishment reports.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col-editorial">
+          <div class="editorial-card">
+            <span class="eyebrow">Office of the President</span>
+            <h2 class="section-title" style="font-size:2rem;margin-bottom:0.5rem;">Dr. Ma. Carla A. Ochotorena</h2>
+            <p style="font-weight:600;color:var(--wmsu-crimson);margin-top:0;">University President | Vice-Chairperson, WMSU Board of Regents</p>
+            <p>Leads institutional strategy toward Smart Research University 2040, overseeing academic quality assurance, ISO 9001:2015 compliance, research expansion, and community service across Zamboanga Peninsula.</p>
+          </div>
+          <div class="editorial-card-warm">
+            <span class="eyebrow">President's Quarterly Reports</span>
+            <div class="program-list">
+              <div class="program-row"><span class="program-title">4th Quarter Report 2025</span><span class="program-note">January 6, 2026</span></div>
+              <div class="program-row"><span class="program-title">3rd Quarter Report 2025</span><span class="program-note">January 6, 2026</span></div>
+              <div class="program-row"><span class="program-title">2nd Quarter Report 2025</span><span class="program-note">January 6, 2026</span></div>
+              <div class="program-row"><span class="program-title">1st Quarter Report 2025</span><span class="program-note">January 6, 2026</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== GOOD GOVERNANCE PAGE ==================== -->
+    <main id="view-governance" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Good Governance</span>
+          </nav>
+          <span class="eyebrow">Public Accountability</span>
+          <h1 class="display-title">Good Governance &amp; Transparency</h1>
+          <p class="section-lead">Statutory disclosures, Bids and Awards Committee (BAC) records, ARTA Citizen's Charter, and Freedom of Information resources.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="filter-tabs" role="tablist" aria-label="Governance Sections">
+              <button type="button" class="filter-tab gov-tab is-active" data-gov-tab="transparency">Transparency Seal</button>
+              <button type="button" class="filter-tab gov-tab" data-gov-tab="bac">BAC &amp; Procurement</button>
+              <button type="button" class="filter-tab gov-tab" data-gov-tab="charter">Citizen's Charter</button>
+              <button type="button" class="filter-tab gov-tab" data-gov-tab="foi">Freedom of Information</button>
+            </div>
+          </div>
+          <div id="gov-content" class="editorial-card"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== NEWS ARCHIVE PAGE ==================== -->
+    <main id="view-news" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>University News</span>
+          </nav>
+          <span class="eyebrow">Public Affairs Office</span>
+          <h1 class="display-title">University News &amp; Stories</h1>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="filter-tabs">
+              <button type="button" class="filter-tab is-active" data-news-cat="All">All Stories</button>
+              <button type="button" class="filter-tab" data-news-cat="Extension & Instruction">Extension &amp; Instruction</button>
+              <button type="button" class="filter-tab" data-news-cat="Awards & Recognition">Awards &amp; Recognition</button>
+              <button type="button" class="filter-tab" data-news-cat="Academic Exchange">Academic Exchange</button>
+              <button type="button" class="filter-tab" data-news-cat="Internationalization">Internationalization</button>
+            </div>
+          </div>
+          <div id="news-archive-grid" class="college-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== SINGLE NEWS ARTICLE PAGE ==================== -->
+    <main id="view-article" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span>
+            <button type="button" data-page="news">News</button><span>/</span>
+            <span id="article-breadcrumb">Story</span>
+          </nav>
+          <span id="article-kicker" class="eyebrow">News</span>
+          <h1 id="article-title" class="display-title" style="font-size:clamp(2rem,3.6vw,3.2rem);"></h1>
+          <p id="article-author" style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;"></p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col-editorial">
+          <article>
+            <figure style="margin:0 0 2rem;">
+              <img id="article-image" src="assets/images/news-seminar.jpg" alt="" style="width:100%;aspect-ratio:16/10;object-fit:cover;" />
+              <figcaption id="article-caption" style="font-size:0.8rem;color:var(--text-muted);margin-top:0.75rem;"></figcaption>
+            </figure>
+            <div id="article-body" class="article-body"></div>
+          </article>
+          <aside class="editorial-card-warm">
+            <span class="eyebrow">More from WMSU</span>
+            <h2 class="section-title" style="font-size:1.5rem;margin-bottom:0.5rem;">Related Stories</h2>
+            <div id="article-related"></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== ONLINE SERVICES / PORTALS HUB ==================== -->
+    <main id="view-services" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Online Services</span>
+          </nav>
+          <span id="service-kicker" class="eyebrow">Student &amp; Faculty Access</span>
+          <h1 id="service-title" class="display-title">MyWMSU Unified Portal</h1>
+          <p id="service-desc" class="section-lead"></p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="college-grid">
+            <button type="button" class="college-cell" data-service-tab="mywmsu">
+              <div><div class="college-meta-row"><span class="college-acronym">PORTAL</span></div><h3 class="college-name">MyWMSU Unified Portal</h3><p class="college-summary">Grades, schedules, enlistment records, and faculty services.</p></div>
+              <span class="college-link-label">Select portal</span>
+            </button>
+            <button type="button" class="college-cell" data-service-tab="freshman">
+              <div><div class="college-meta-row"><span class="college-acronym">ADMISSIONS</span></div><h3 class="college-name">Freshman Pre-Admission</h3><p class="college-summary">Undergraduate applicant profile and CET intake.</p></div>
+              <span class="college-link-label">Select portal</span>
+            </button>
+            <button type="button" class="college-cell" data-service-tab="graduate">
+              <div><div class="college-meta-row"><span class="college-acronym">GRADUATE</span></div><h3 class="college-name">Graduate Pre-Admission</h3><p class="college-summary">Masteral and doctoral admissions gateway.</p></div>
+              <span class="college-link-label">Select portal</span>
+            </button>
+            <button type="button" class="college-cell" data-service-tab="registration">
+              <div><div class="college-meta-row"><span class="college-acronym">ENROLLMENT</span></div><h3 class="college-name">Online Registration</h3><p class="college-summary">Term registration and Certificate of Registration processing.</p></div>
+              <span class="college-link-label">Select portal</span>
+            </button>
+            <button type="button" class="college-cell" data-service-tab="advising">
+              <div><div class="college-meta-row"><span class="college-acronym">ACADEMIC</span></div><h3 class="college-name">Online Advising</h3><p class="college-summary">Curriculum evaluation with your College Adviser.</p></div>
+              <span class="college-link-label">Select portal</span>
+            </button>
+            <button type="button" class="college-cell" data-service-tab="enlistment">
+              <div><div class="college-meta-row"><span class="college-acronym">SCHEDULING</span></div><h3 class="college-name">Online Enlistment</h3><p class="college-summary">Subject selection and class load confirmation.</p></div>
+              <span class="college-link-label">Select portal</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== EVENTS & ACADEMIC CALENDAR ==================== -->
+    <main id="view-events" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Academic Calendar</span>
+          </nav>
+          <span class="eyebrow">Schedules &amp; Notices</span>
+          <h1 class="display-title">Events &amp; Academic Calendar</h1>
+          <p class="section-lead">Key academic windows, institutional orientations, and official university schedules.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container editorial-card">
+          <div class="program-list">
+            <div class="program-row"><span class="program-title">Pre-Admission &amp; CET Application Windows</span><span class="program-note">Testing Center (TEC)</span></div>
+            <div class="program-row"><span class="program-title">Online Advising &amp; Subject Enlistment</span><span class="program-note">University Registrar</span></div>
+            <div class="program-row"><span class="program-title">ARTA &amp; Ease of Doing Business Orientation</span><span class="program-note">Institutional Governance</span></div>
+            <div class="program-row"><span class="program-title">ISLA Project Regional Teacher Clinics</span><span class="program-note">Extension &amp; CSM</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== CAREERS PAGE ==================== -->
+    <main id="view-careers" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Careers</span>
+          </nav>
+          <span class="eyebrow">Human Resource Management</span>
+          <h1 class="display-title">Careers at WMSU</h1>
+          <p class="section-lead">Faculty, research, and administrative opportunities in public higher education in Zamboanga City.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container editorial-card">
+          <p>Western Mindanao State University adheres to Civil Service Commission (CSC) merit and fitness standards and Equal Employment Opportunity Principles (EEOP). Official vacancy postings and qualification standards are published through the Human Resource Management Office (HRMO) and the Philippine Transparency Seal portal.</p>
+          <button type="button" class="btn btn-outline-dark" data-gov-tab="transparency">View Governance Disclosures</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== CONTACT & DIRECTORY PAGE ==================== -->
+    <main id="view-contact" class="page-view hidden">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <button type="button" data-page="home">Home</button><span>/</span><span>Contact &amp; Directory</span>
+          </nav>
+          <span class="eyebrow">Campus Directory</span>
+          <h1 class="display-title">Contact Western Mindanao State University</h1>
+          <p class="section-lead">Normal Road, Baliwasan, Zamboanga City, Philippines | Area Code (062)</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container two-col-editorial">
+          <div class="editorial-card">
+            <span class="eyebrow">Official Trunklines &amp; Extensions</span>
+            <div class="program-list">
+              <div class="program-row"><span class="program-title">Main Trunklines</span><span class="program-note">991-1771, 991-1040, 991-3024, 991-3025</span></div>
+              <div class="program-row"><span class="program-title">General Email</span><span class="program-note">wmsu@wmsu.edu.ph</span></div>
+              <div class="program-row"><span class="program-title">Operator</span><span class="program-note">Local 1000</span></div>
+              <div class="program-row"><span class="program-title">Office of the University Registrar</span><span class="program-note">Local 1001</span></div>
+              <div class="program-row"><span class="program-title">Admission Office</span><span class="program-note">Local 1025</span></div>
+              <div class="program-row"><span class="program-title">Testing Center (TEC)</span><span class="program-note">Local 1026 | tec@wmsu.edu.ph</span></div>
+              <div class="program-row"><span class="program-title">Student Affairs (OSAS)</span><span class="program-note">Local 1029</span></div>
+              <div class="program-row"><span class="program-title">Scholarship Office</span><span class="program-note">Local 1048</span></div>
+            </div>
+          </div>
+
+          <div class="editorial-card-warm">
+            <span class="eyebrow">Send an Inquiry</span>
+            <h2 class="section-title" style="font-size:1.65rem;margin-bottom:1rem;">Public Affairs Desk</h2>
+            <form id="contact-form" style="display:flex;flex-direction:column;gap:1rem;">
+              <div>
+                <label for="c-name" style="display:block;font-size:0.78rem;font-weight:600;margin-bottom:4px;">Full Name</label>
+                <input id="c-name" class="search-input" style="max-width:none;" type="text" required placeholder="Juan Dela Cruz" />
+              </div>
+              <div>
+                <label for="c-email" style="display:block;font-size:0.78rem;font-weight:600;margin-bottom:4px;">Email Address</label>
+                <input id="c-email" class="search-input" style="max-width:none;" type="email" required placeholder="name@example.com" />
+              </div>
+              <div>
+                <label for="c-msg" style="display:block;font-size:0.78rem;font-weight:600;margin-bottom:4px;">Message</label>
+                <textarea id="c-msg" rows="4" required style="width:100%;padding:0.75rem;border:1px solid var(--border-medium);background:#FFFFFF;" placeholder="Write your inquiry..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+              <p id="contact-feedback" class="hidden" style="font-size:0.875rem;color:var(--wmsu-crimson);font-weight:600;margin:0;">Thank you. Your inquiry has been recorded for the Public Affairs Office.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- COMPREHENSIVE INSTITUTIONAL FOOTER                                   -->
+  <!-- =================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <button type="button" class="brand-lockup" data-page="home">
+            <svg class="brand-seal" aria-hidden="true"><use href="#wmsu-seal"/></svg>
+            <span class="brand-text">
+              <span class="brand-name" style="color:#FFFFFF;font-size:1.2rem;">Western Mindanao State University</span>
+              <span class="brand-motto" style="color:#C7C3BA;">A Smart Research University by 2040</span>
+            </span>
+          </button>
+          <address class="footer-address">
+            Normal Road, Baliwasan<br />
+            Zamboanga City, 7000 Philippines<br />
+            Tel: <a href="tel:+63629911771">(062) 991-1771</a> / <a href="tel:+63629911040">991-1040</a><br />
+            Email: <a href="mailto:wmsu@wmsu.edu.ph">wmsu@wmsu.edu.ph</a><br />
+            ISO 9001:2015 Certified Institution
+          </address>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Academics</h2>
+          <ul class="footer-list">
+            <li><button type="button" data-page="academics">All 17 Colleges</button></li>
+            <li><button type="button" data-college="ccs">College of Computing Studies</button></li>
+            <li><button type="button" data-college="coe">College of Engineering</button></li>
+            <li><button type="button" data-college="com">College of Medicine</button></li>
+            <li><button type="button" data-college="con">College of Nursing</button></li>
+            <li><button type="button" data-college="col">College of Law</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Admissions &amp; Portals</h2>
+          <ul class="footer-list">
+            <li><button type="button" data-page="admissions">Admission Guidelines</button></li>
+            <li><button type="button" data-service-tab="mywmsu">MyWMSU Portal</button></li>
+            <li><button type="button" data-service-tab="freshman">Freshman Pre-Admission</button></li>
+            <li><button type="button" data-service-tab="graduate">Graduate Pre-Admission</button></li>
+            <li><button type="button" data-service-tab="registration">Online Registration</button></li>
+            <li><button type="button" data-page="events">Academic Calendar</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Good Governance</h2>
+          <ul class="footer-list">
+            <li><button type="button" data-gov-tab="transparency">Philippine Transparency Seal</button></li>
+            <li><button type="button" data-gov-tab="charter">Citizen's Charter (ARTA)</button></li>
+            <li><button type="button" data-gov-tab="bac">BAC &amp; Procurement</button></li>
+            <li><button type="button" data-gov-tab="foi">Freedom of Information (FOI)</button></li>
+            <li><button type="button" data-page="administration">President's Quarterly Reports</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">University</h2>
+          <ul class="footer-list">
+            <li><button type="button" data-page="about">About WMSU</button></li>
+            <li><button type="button" data-page="research">Research &amp; Rankings</button></li>
+            <li><button type="button" data-page="student-life">Campus Life</button></li>
+            <li><button type="button" data-page="news">University Newsroom</button></li>
+            <li><button type="button" data-page="careers">Careers</button></li>
+            <li><button type="button" data-page="contact">Contact &amp; Directory</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Western Mindanao State University. All Rights Reserved.</div>
+        <div class="compliance-badges">
+          <button type="button" data-gov-tab="transparency">Transparency Seal</button>
+          <button type="button" data-gov-tab="charter">ARTA Citizen's Charter</button>
+          <button type="button" data-gov-tab="foi">FOI Philippines</button>
+          <button type="button" data-gov-tab="foi">DPO/DPS Data Privacy</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Search Modal -->
+  <div id="search-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="search-modal-title" class="modal-title">Search WMSU</h2>
+        <button type="button" id="search-close" class="btn-quiet">Close</button>
+      </div>
+      <label for="global-search-input" class="sr-only">Search colleges, programs, and news</label>
+      <input id="global-search-input" class="search-input" style="max-width:none;" type="search" placeholder="Search colleges, degree programs, or university news..." />
+      <div id="global-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

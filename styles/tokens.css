@@ -1,0 +1,81 @@
+/* ==========================================================================
+   Western Mindanao State University (WMSU) Editorial Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Institutional Palette: Restrained WMSU Crimson + Warm Editorial Neutrals */
+  --wmsu-crimson: #8C001A;
+  --wmsu-crimson-deep: #640012;
+  --wmsu-crimson-hover: #A6001F;
+  --wmsu-crimson-soft: #F8ECEE;
+
+  --wmsu-gold: #A97B23;
+  --wmsu-gold-soft: #F6EFE0;
+
+  --wmsu-navy: #142B44;
+  --wmsu-navy-deep: #0C1B2C;
+
+  /* Editorial Surfaces */
+  --bg-page: #FFFFFF;
+  --bg-warm: #F6F4EF;
+  --bg-stone: #ECE8DF;
+  --bg-ink: #121316;
+  --bg-ink-soft: #1B1D22;
+
+  /* Text Hierarchy (WCAG 2.1 AA+) */
+  --text-primary: #141414;
+  --text-secondary: #474747;
+  --text-muted: #666666;
+  --text-on-dark: #F7F5F0;
+  --text-on-dark-muted: #C7C3BA;
+
+  /* Borders & Rules */
+  --border-light: #E2DDD3;
+  --border-medium: #C9C2B5;
+  --border-dark: rgba(255, 255, 255, 0.16);
+
+  /* Typography: Editorial Serif + Clean Humanist Sans */
+  --font-serif: "Cormorant Garamond", "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-editorial: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.5rem;
+  --text-4xl: clamp(2.5rem, 4.8vw, 4.25rem);
+
+  /* Spacing Scale (8px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 5.5rem;
+  --space-16: 7.5rem;
+
+  /* Layout & Geometry: Crisp, Institutional, Restrained */
+  --container-max: 1320px;
+  --container-narrow: 920px;
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+
+  /* Understated Elevation */
+  --shadow-subtle: 0 1px 2px rgba(18, 19, 22, 0.06);
+  --shadow-header: 0 4px 20px rgba(18, 19, 22, 0.08);
+  --shadow-overlay: 0 18px 48px rgba(18, 19, 22, 0.24);
+
+  /* Motion Timing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 640ms;
+}
