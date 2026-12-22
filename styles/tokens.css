@@ -46,8 +46,8 @@
   --text-lg: 1.125rem;
   --text-xl: 1.375rem;
   --text-2xl: 1.875rem;
-  --text-3xl: 2.25rem;
-  --text-4xl: clamp(2.1rem, 3.5vw, 3.4rem);
+  --text-3xl: 2.15rem;
+  --text-4xl: clamp(2rem, 3.1vw, 3.1rem);
 
   /* Spacing Scale (8px base) */
   --space-1: 0.25rem;
@@ -62,8 +62,8 @@
   --space-16: 7.5rem;
 
   /* Layout & Geometry: Crisp, Institutional, Restrained */
-  --container-max: 1240px;
-  --container-narrow: 880px;
+  --container-max: 1120px;
+  --container-narrow: 840px;
   --radius-none: 0px;
   --radius-xs: 2px;
   --radius-sm: 3px;
