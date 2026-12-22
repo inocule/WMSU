@@ -1424,6 +1424,138 @@ a {
   margin-top: 6px;
 }
 
+/* Accreditations & Internationalization Strip */
+.accreditations-band {
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border-light);
+  padding: var(--space-6) 0;
+}
+
+.accreditations-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.8fr);
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.accreditations-img {
+  width: 100%;
+  max-height: 82px;
+  object-fit: contain;
+  object-position: right center;
+}
+
+/* President's Corner Stacked Report Rows with Official Banner Thumbnails */
+.reports-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.report-thumb-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem;
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  text-align: left;
+  transition: border-color var(--duration-fast), background-color var(--duration-fast);
+}
+
+.report-thumb-row:hover {
+  border-color: var(--wmsu-crimson);
+  background: var(--bg-warm);
+}
+
+.report-thumb-img {
+  width: 112px;
+  height: 64px;
+  object-fit: cover;
+  display: block;
+}
+
+.report-thumb-row .report-title {
+  display: block;
+}
+
+.report-thumb-row .report-date {
+  display: block;
+  margin-top: 3px;
+}
+
+/* Board of Regents 4-Column Portrait Gallery */
+.bor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.bor-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-top: 3px solid var(--wmsu-crimson);
+  display: flex;
+  flex-direction: column;
+}
+
+.bor-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.bor-info {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bor-name {
+  font-family: var(--font-editorial);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.25;
+  margin: 0;
+}
+
+.bor-role {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--wmsu-crimson);
+  line-height: 1.35;
+}
+
+.bor-sub {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+@media (max-width: 1024px) {
+  .bor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .accreditations-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .accreditations-img {
+    object-position: left center;
+  }
+}
+
+@media (max-width: 560px) {
+  .bor-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 /* ==========================================================================
    Institutional Portals Bar
    ========================================================================== */

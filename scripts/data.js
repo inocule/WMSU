@@ -304,41 +304,140 @@ window.WMSU_DATA = {
 
   portals: {
     mywmsu: {
-      title: 'MyWMSU Unified Portal',
+      title: 'MyWMSU Unified Portal (ARIS)',
       category: 'Student & Faculty Access',
-      desc: 'Sign in with your institutional WMSU credentials to access grades, class schedules, enlistment records, and faculty services.'
+      system: 'myWMSU / Academic Records and Information System',
+      audience: 'Continuing Students, Faculty Members, and Academic Advisers',
+      desc: 'Centralized institutional portal for viewing semester grades, class schedules, official enrollment records, Certificate of Registration (COR) status, and faculty class rosters.',
+      steps: [
+        'Open the official MyWMSU portal via wmsu.edu.ph using your assigned institutional Student ID or Faculty credentials.',
+        'Review your active semester schedule, curriculum checklist, and verified grades posted by your College.',
+        'For locked or forgotten passwords, submit a Request to Reset for myWMSU Portal Account through the official online request channel.',
+        'Coordinate with your College Secretary or the Management Information Systems Office (MISO) for account record corrections.'
+      ],
+      features: [
+        'View official semester grades and curriculum progress',
+        'Access class schedules and Certificate of Registration (COR) verification',
+        'Faculty class list management and grade encoding',
+        'Account password recovery via official myWMSU Reset Request'
+      ],
+      contact: 'Office of the University Registrar: (062) 991-1771 loc. 1001 | General Inquiries: wmsu@wmsu.edu.ph',
+      officialUrl: 'https://wmsu.edu.ph/'
     },
     freshman: {
-      title: 'Freshman Pre-Admission Portal',
+      title: 'Freshman Online Pre-Admission',
       category: 'Undergraduate Intake',
-      desc: 'Applicant profile creation and WMSU College Entrance Test (CET) pre-admission guidelines for incoming first-year undergraduate students.'
+      system: 'WMSU Testing & Evaluation Center (TEC) Intake',
+      audience: 'Incoming First-Year Undergraduate Applicants & Senior High School Graduates',
+      desc: 'Gateway for incoming undergraduate applicants preparing for the WMSU College Entrance Test (CET) and initial college placement.',
+      steps: [
+        'Complete the Freshmen Online Pre-Admission profile when the official application window opens on wmsu.edu.ph.',
+        'Prepare original and photocopied credentials: Form 138 (Grade 12 Report Card), PSA Birth Certificate, Certificate of Good Moral Character, and 2x2 ID photos.',
+        'Submit application requirements directly in person to the Testing and Evaluation Center (TEC) at Main Campus (proxies are generally not accommodated).',
+        'Attend your scheduled WMSU College Entrance Test (CET) and await official college qualification results.'
+      ],
+      features: [
+        'WMSU College Entrance Test (CET) schedule and qualification tracking',
+        'Direct college placement across 17 academic units',
+        'RA 10931 Free Higher Education eligibility upon admission',
+        'Dedicated Testing Center support via tec@wmsu.edu.ph'
+      ],
+      contact: 'Testing & Evaluation Center (TEC): (062) 991-1771 loc. 1026 | Mobile: 0953-843-2342 | Email: tec@wmsu.edu.ph',
+      officialUrl: 'https://wmsu.edu.ph/'
     },
     graduate: {
-      title: 'Graduate Pre-Admission Portal',
-      category: 'Postgraduate Admissions',
-      desc: 'Application gateway for Masteral, Doctoral, and professional postgraduate degree applicants across WMSU graduate schools.'
+      title: 'Graduate & Medicine Pre-Admission',
+      category: 'Postgraduate & Professional Admissions',
+      system: 'Graduate School, Law & Medicine Intake',
+      audience: 'Masteral, Doctoral, Juris Doctor (JD), and Doctor of Medicine (MD) Applicants',
+      desc: 'Specialized pre-admission pathway for professionals and scholars pursuing Masteral, Doctoral, Law, and Medical degrees at WMSU.',
+      steps: [
+        'Select your target postgraduate degree (such as MIT, MAN, MPA, DPA, Juris Doctor, or Doctor of Medicine) from the Academics Directory.',
+        'Submit the Graduate or Medicine Pre-Admission form during the announced intake period on wmsu.edu.ph.',
+        'Prepare Official Transcript of Records (TOR), Honorable Dismissal, PRC License (if applicable), and college-specific recommendation letters.',
+        'Complete the required graduate entrance assessment or College Admissions interview.'
+      ],
+      features: [
+        'Master in Information Technology (MIT), Master of Arts in Nursing (MAN), MPA, and DPA tracks',
+        'Professional degrees: Doctor of Medicine (MD) and Juris Doctor (JD)',
+        'College-level interview and thesis/dissertation advising',
+        'Flexible schedules for working professionals in Region IX'
+      ],
+      contact: 'Admission Office: (062) 991-1771 loc. 1025 | Registrar: loc. 1001 | wmsu@wmsu.edu.ph',
+      officialUrl: 'https://wmsu.edu.ph/'
     },
     registration: {
       title: 'Online Registration System',
-      category: 'Enrollment Services',
-      desc: 'Term registration confirmation, fee assessment verification, and official Certificate of Registration (COR) processing.'
+      category: 'Term Enrollment Services',
+      system: 'WMSU Office of the University Registrar',
+      audience: 'Qualified Freshmen, Transferees, and Continuing Students',
+      desc: 'Official term registration workflow covering medical clearance, fee assessment verification, RA 10931 Free Higher Education tagging, and Certificate of Registration (COR) issuance.',
+      steps: [
+        'For new students, secure Physical and Medical Examination (PME) clearance from the University Health Center.',
+        'Submit verified admission documents in dual brown envelopes to your respective College Admission Office.',
+        'Confirm your encoded subjects and fee assessment (or RA 10931 Free Higher Education coverage for eligible undergraduate students).',
+        'Proceed to the Cashiering section if fees apply, then secure your official stamped Certificate of Registration (COR).'
+      ],
+      features: [
+        'Official Certificate of Registration (COR) validation',
+        'Free Higher Education (RA 10931) billing and exemption verification',
+        'Term enrollment status tracking for continuing students',
+        'Registrar certifications and Transcript of Records (TOR) requests'
+      ],
+      contact: 'Office of the University Registrar: (062) 991-1771 loc. 1001 | Main Campus, Baliwasan',
+      officialUrl: 'https://wmsu.edu.ph/'
     },
     advising: {
       title: 'Online Academic Advising',
       category: 'Curriculum Evaluation',
-      desc: 'Digital curriculum evaluation and subject prerequisite verification with your respective College Adviser.'
+      system: 'College Academic Advising & Curriculum Check',
+      audience: 'Continuing, Irregular, and Shifting Students',
+      desc: 'Structured academic advising workflow connecting students with their assigned College Advisers to verify course prerequisites, study loads, and graduation progress.',
+      steps: [
+        'Log in to myWMSU to review your completed subjects, grades, and remaining curriculum units.',
+        'Initiate online advising with your designated College Program Adviser prior to subject enlistment.',
+        'Verify prerequisite clearances, overloaded/underloaded unit approvals, or bridging subjects if shifting.',
+        'Receive Adviser sign-off so your account is cleared for Online Subject Enlistment.'
+      ],
+      features: [
+        'Prerequisite and co-requisite curriculum verification',
+        'Unit load evaluation for regular and irregular students',
+        'Shifting and transferee subject crediting guidance',
+        'Direct coordination with all 17 WMSU College Offices'
+      ],
+      contact: 'Academic Affairs (VPAA) / College Offices: (062) 991-1771 loc. 1000 (Operator)',
+      officialUrl: 'https://wmsu.edu.ph/'
     },
     enlistment: {
       title: 'Online Subject Enlistment',
       category: 'Class Scheduling',
-      desc: 'Class section selection, schedule conflict verification, and academic load confirmation for continuing students.'
+      system: 'myWMSU Section & Load Encoding',
+      audience: 'Advised Continuing & Incoming Students',
+      desc: 'Digital subject enlistment and class section scheduling to confirm your official academic load without time conflicts.',
+      steps: [
+        'Confirm that your Online Academic Advising clearance is active for the current term.',
+        'Browse open class sections offered by your College and servicing departments.',
+        'Select your subjects and check for schedule conflicts before locking your enlistment.',
+        'Proceed to Online Registration confirmation to finalize your Certificate of Registration (COR).'
+      ],
+      features: [
+        'Real-time class section availability and schedule conflict checks',
+        'Automated unit load tally against curriculum limits',
+        'Adding, changing, and dropping (ACD) window guidance',
+        'Seamless handoff to Registrar COR generation'
+      ],
+      contact: 'Office of the University Registrar: (062) 991-1771 loc. 1001 | Admission Office: loc. 1025',
+      officialUrl: 'https://wmsu.edu.ph/'
     }
   },
 
   governance: {
     transparency: {
       title: 'Philippine Transparency Seal',
-      subtitle: 'Compliance with National Budget Circular No. 542 and institutional financial accountability standards.',
+      legalBasis: 'National Budget Circular No. 542 & General Appropriations Act',
+      subtitle: 'Compliance with national public accountability standards for state universities and colleges (SUCs).',
+      guidance: 'All statutory financial statements, approved annual budgets, agency mandates, and performance ranking guidelines are published in compliance with Department of Budget and Management (DBM) transparency directives.',
+      contact: 'Office of the Vice President for Administration and Finance (VPAF) | (062) 991-1771',
       items: [
         'Agency Mandates, Functions, Names of Officials with their Position and Designation, and Contact Information',
         'Annual Financial Reports (FARs), Statement of Appropriations, Allotments, Obligations, Disbursements and Balances',
@@ -348,7 +447,10 @@ window.WMSU_DATA = {
     },
     charter: {
       title: "WMSU Citizen's Charter (ARTA Compliance)",
-      subtitle: 'Anti-Red Tape Authority (ARTA) and Ease of Doing Business service standards across frontline university offices.',
+      legalBasis: 'Republic Act No. 11032 (Ease of Doing Business and Efficient Government Service Delivery Act)',
+      subtitle: 'Anti-Red Tape Authority (ARTA) service standards, processing times, and frontline office steps.',
+      guidance: 'Every frontline office at WMSU maintains documented step-by-step procedures, maximum processing times, responsible personnel, and client feedback mechanisms audited under ISO 9001:2015 and ARTA standards.',
+      contact: 'Institutional Quality Assurance & ARTA Desk | Normal Road, Baliwasan, Zamboanga City',
       items: [
         'Office of the University Registrar: Transcript of Records (TOR), Diploma, and Enrollment Certifications',
         'Admissions and Testing Office: Freshman and Graduate Pre-Admission Processing',
@@ -358,7 +460,10 @@ window.WMSU_DATA = {
     },
     bac: {
       title: 'Bids and Awards Committee (BAC) and Procurement',
-      subtitle: 'Public bidding notices, Annual Procurement Plans (RA 12009), and Procurement Monitoring Reports.',
+      legalBasis: 'Republic Act No. 12009 (New Government Procurement Act)',
+      subtitle: 'Public bidding notices, Annual Procurement Plans (APP), and Procurement Monitoring Reports (PMR).',
+      guidance: 'Prospective suppliers, contractors, and consultants may inspect active Invitations to Bid (ITB), Supplemental Bid Bulletins, and Notices of Award posted in accordance with PhilGEPS and RA 12009 guidelines.',
+      contact: 'BAC Secretariat, Main Campus, Normal Road, Baliwasan, Zamboanga City | (062) 991-1771',
       items: [
         'Ref: 26-02-043 | FY 2026 1st Semester Procurement Monitoring Report (PMR) (Submitted July 2026)',
         'Updated Annual Procurement Plan (APP) under Republic Act No. 12009 (Posted March 2026)',
@@ -367,8 +472,11 @@ window.WMSU_DATA = {
       ]
     },
     foi: {
-      title: 'Freedom of Information (FOI) Portal',
-      subtitle: 'Executive Order No. 2 (s. 2016): People Freedom of Information Manual and public data access.',
+      title: 'Freedom of Information (FOI) and Data Privacy',
+      legalBasis: 'Executive Order No. 2 (s. 2016) & Republic Act No. 10173 (Data Privacy Act)',
+      subtitle: 'Public access to official university records alongside National Privacy Commission (NPC) DPO/DPS compliance.',
+      guidance: 'Citizens requesting public university records may submit a standard FOI request form with valid identification to the FOI Receiving Officer. Personal data processed by WMSU is safeguarded by the university Data Protection Officer (DPO/DPS).',
+      contact: 'FOI Receiving Officer & Data Protection Officer | wmsu@wmsu.edu.ph | (062) 991-1771',
       items: [
         'WMSU People Freedom of Information (FOI) Manual and One-Page FOI Citizen Guide',
         'FOI Standard Request Form and Inventory of Exceptions to Access to Information',
@@ -376,5 +484,53 @@ window.WMSU_DATA = {
         'FOI Receiving Officer Directory: Main Campus, Normal Road, Baliwasan, Zamboanga City'
       ]
     }
-  }
+  },
+
+  quarterlyReports: [
+    {
+      id: 'q4-2025',
+      title: '4th Quarter Report 2025',
+      date: 'January 6, 2026',
+      summary: 'Highlights year-end institutional milestones across instruction, regional extension clinics in Basilan (ISLA Project), DICT IX & BASULTA recognition, and preparation for 2026 global rankings benchmarking.'
+    },
+    {
+      id: 'q3-2025',
+      title: '3rd Quarter Report 2025',
+      date: 'January 6, 2026',
+      summary: 'Covers first-semester academic opening, ISO 9001:2015 quality management audits, faculty research outputs, and student services expansion under OSAS.'
+    },
+    {
+      id: 'q2-2025',
+      title: '2nd Quarter Report 2025',
+      date: 'January 6, 2026',
+      summary: 'Documents commencement activities, accreditation milestones across undergraduate and graduate colleges, and community development partnerships across Zamboanga Peninsula.'
+    },
+    {
+      id: 'q1-2025',
+      title: '1st Quarter Report 2025',
+      date: 'January 6, 2026',
+      summary: 'Details annual budget execution, RA 12009 Annual Procurement Plan updates, international academic linkages, and Smart Research University 2040 roadmap alignment.'
+    },
+    {
+      id: 'q1-2024',
+      title: "President's Report 1st Quarter 2024",
+      date: 'April 11, 2024',
+      summary: 'Presents foundational 2024 institutional accomplishments in academic program accreditation, infrastructure modernization, student support, and regional partnerships.'
+    }
+  ],
+
+  boardOfRegents: [
+    { name: 'HON. Myrna Q. Mallari', role: 'Commissioner, CHED', sub: 'Chair-Designate, WMSU-BOR', photo: 'assets/images/bor/mallari.jpg' },
+    { name: 'HON. Ma. Carla A. Ochotorena', role: 'President, WMSU', sub: 'Vice-Chairperson, WMSU-BOR', photo: 'assets/images/bor/ochotorena.jpg' },
+    { name: 'HON. Rolando L. Macasaet', role: 'Representative of Hon. Loren Legarda', sub: 'Chairman, Senate Committee on Higher, Technical and Vocational Education', photo: 'assets/images/bor/macasaet.jpg' },
+    { name: 'HON. Jude A. Acidre', role: 'Chairperson, House Committee on Higher and Technical Education', sub: 'Member, WMSU-BOR', photo: 'assets/images/bor/acidre.jpg' },
+    { name: 'HON. Rosemarie S. Salazar', role: 'Regional Director, DOST IX', sub: 'Member, WMSU-BOR', photo: 'assets/images/bor/salazar.jpg' },
+    { name: 'HON. Maria Felicidad R. Guerrero', role: 'Regional Director, DEPDev IX', sub: 'Member, WMSU Board of Regents', photo: 'assets/images/bor/guerrero.jpg' },
+    { name: 'HON. Inocente P. Locson', role: 'Private Sector Representative', sub: 'Member, WMSU-BOR', photo: 'assets/images/bor/locson.jpg' },
+    { name: 'HON. Jose L. Lobregat', role: 'Private Sector Representative', sub: 'Member, WMSU-BOR', photo: 'assets/images/bor/lobregat.jpg' },
+    { name: 'HON. Florencio M. Liong, Jr.', role: 'President, WMSU United General Alumni Association', sub: 'Member, WMSU-BOR', photo: 'assets/images/bor/liong.jpg' },
+    { name: 'HON. Adrian P. Semorlan', role: 'President, WMSU Faculty Union Association, Inc.', sub: 'Member, WMSU-BOR', photo: 'assets/images/bor/semorlan.jpg' },
+    { name: 'HON. Alexa Marie T. Murillo', role: 'President, University Student Council', sub: 'Member, WMSU-BOR', photo: 'assets/images/bor/murillo.jpg' },
+    { name: 'DR. Al-Ghani D. Mohammad', role: 'University and Board Secretary', sub: 'WMSU Board of Regents', photo: 'assets/images/bor/mohammad.jpg' }
+  ]
 };

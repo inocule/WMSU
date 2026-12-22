@@ -315,8 +315,10 @@
     const host = document.getElementById('gov-content');
     if (host) {
       host.innerHTML = `
+        <span class="eyebrow">${data.legalBasis || 'Statutory Compliance'}</span>
         <h2 class="section-title" style="font-size:2rem;margin-bottom:0.5rem;">${data.title}</h2>
-        <p class="section-lead" style="margin-top:0;margin-bottom:2rem;font-size:1rem;">${data.subtitle}</p>
+        <p class="section-lead" style="margin-top:0;margin-bottom:1.25rem;font-size:1rem;">${data.subtitle}</p>
+        <p style="font-size:0.95rem;color:var(--text-secondary);margin-bottom:2rem;max-width:72ch;">${data.guidance || ''}</p>
         <div class="program-list">
           ${data.items.map((item) => `
             <div class="program-row">
@@ -325,6 +327,10 @@
             </div>
           `).join('')}
         </div>
+        <div style="margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid var(--border-light);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+          <span style="font-size:0.85rem;color:var(--text-muted);">${data.contact || ''}</span>
+          <a href="https://wmsu.edu.ph/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Verify on wmsu.edu.ph</a>
+        </div>
       `;
     }
     navigateTo('governance');
@@ -332,13 +338,88 @@
 
   function openService(portalKey) {
     const info = DATA.portals[portalKey] || DATA.portals.mywmsu;
-    document.getElementById('service-kicker').textContent = info.category;
+    document.getElementById('service-kicker').textContent = `${info.category} | ${info.system || 'WMSU Online Services'}`;
     document.getElementById('service-title').textContent = info.title;
     document.getElementById('service-desc').textContent = info.desc;
+
+    const body = document.getElementById('service-detail-body');
+    if (body) {
+      body.innerHTML = `
+        <div class="editorial-card">
+          <span class="eyebrow">Step-by-Step Guide</span>
+          <h2 class="section-title" style="font-size:1.85rem;margin-bottom:1rem;">How to Use ${info.title}</h2>
+          <div class="program-list">
+            ${(info.steps || []).map((step, idx) => `
+              <div class="program-row">
+                <div class="program-title" style="font-family:var(--font-sans);font-size:0.95rem;"><strong>Step ${idx + 1}:</strong> ${step}</div>
+              </div>
+            `).join('')}
+          </div>
+          <div style="margin-top:1.75rem;">
+            <span class="eyebrow">Key Services &amp; Capabilities</span>
+            <ul style="margin:0.5rem 0 0;padding-left:1.25rem;color:var(--text-secondary);font-size:0.95rem;display:flex;flex-direction:column;gap:0.45rem;">
+              ${(info.features || []).map((f) => `<li>${f}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+
+        <aside class="editorial-card-warm">
+          <span class="eyebrow">Portal Access &amp; Support</span>
+          <h3 class="section-title" style="font-size:1.55rem;margin-bottom:0.75rem;">Who Uses This Portal</h3>
+          <p style="font-size:0.92rem;color:var(--text-secondary);margin-bottom:1.25rem;">${info.audience || 'WMSU Students, Applicants, and Personnel'}</p>
+          <div style="padding:1rem;background:#FFFFFF;border:1px solid var(--border-light);font-size:0.85rem;color:var(--text-secondary);margin-bottom:1.5rem;">
+            <strong style="display:block;color:var(--text-primary);margin-bottom:4px;">Support Office</strong>
+            ${info.contact || 'Office of the University Registrar: (062) 991-1771 loc. 1001'}
+          </div>
+          <div style="display:flex;flex-direction:column;gap:0.75rem;">
+            <a href="${info.officialUrl || 'https://wmsu.edu.ph/'}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Launch on Official wmsu.edu.ph</a>
+            <button type="button" class="btn btn-outline-dark" data-page="admissions">View Admission Guidelines</button>
+            <button type="button" class="btn btn-outline-dark" data-page="contact">Contact Campus Directory</button>
+          </div>
+        </aside>
+      `;
+    }
+
     document.querySelectorAll('#persistent-portals-strip .portal-item').forEach((item) => {
       item.classList.toggle('is-active', item.dataset.serviceTab === portalKey);
     });
     navigateTo('services');
+  }
+
+  function renderAdminReports(selectedId = 'q4-2025') {
+    const listEl = document.getElementById('admin-reports-list');
+    const detailEl = document.getElementById('admin-report-detail');
+    if (!listEl || !detailEl || !DATA.quarterlyReports) return;
+
+    listEl.innerHTML = DATA.quarterlyReports.map((r) => `
+      <button type="button" class="program-row" data-report-id="${r.id}" style="width:100%;text-align:left;${r.id === selectedId ? 'border-left:3px solid var(--wmsu-crimson);padding-left:0.75rem;' : ''}">
+        <span class="program-title">${r.title}</span>
+        <span class="program-note">${r.date}</span>
+      </button>
+    `).join('');
+
+    const active = DATA.quarterlyReports.find((r) => r.id === selectedId) || DATA.quarterlyReports[0];
+    detailEl.innerHTML = `
+      <img src="assets/images/presidents-corner-banner.jpg" alt="President's Corner Banner" style="width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:1rem;" />
+      <span class="eyebrow">${active.date}</span>
+      <h4 class="section-title" style="font-size:1.35rem;margin-bottom:0.5rem;">${active.title}</h4>
+      <p style="font-size:0.9rem;color:var(--text-secondary);margin:0;">${active.summary}</p>
+    `;
+  }
+
+  function renderBoardOfRegents() {
+    const grid = document.getElementById('bor-gallery-grid');
+    if (!grid || !DATA.boardOfRegents) return;
+    grid.innerHTML = DATA.boardOfRegents.map((m) => `
+      <article class="bor-card">
+        <img class="bor-photo" src="${m.photo}" alt="${m.name}" loading="lazy" />
+        <div class="bor-info">
+          <h3 class="bor-name">${m.name}</h3>
+          <div class="bor-role">${m.role}</div>
+          <div class="bor-sub">${m.sub}</div>
+        </div>
+      </article>
+    `).join('');
   }
 
   function runSearch() {
@@ -382,9 +463,20 @@
       return;
     }
 
-    const el = e.target.closest('[data-dropdown-toggle], [data-page], [data-college], [data-article], [data-gov-tab], [data-service-tab], [data-cluster], [data-news-cat], #menu-trigger, #menu-close, #search-trigger, #search-close');
+    const el = e.target.closest('[data-dropdown-toggle], [data-open-report], [data-report-id], [data-page], [data-college], [data-article], [data-gov-tab], [data-service-tab], [data-cluster], [data-news-cat], #menu-trigger, #menu-close, #search-trigger, #search-close');
     if (!el) {
       if (!e.target.closest('.nav-dropdown')) closeAllDropdowns();
+      return;
+    }
+
+    if (el.dataset.openReport) {
+      renderAdminReports(el.dataset.openReport);
+      navigateTo('administration');
+      return;
+    }
+
+    if (el.dataset.reportId) {
+      renderAdminReports(el.dataset.reportId);
       return;
     }
 
@@ -488,6 +580,8 @@
   renderHomeColleges();
   renderAcademicsDirectory();
   renderNewsArchive();
+  renderAdminReports('q4-2025');
+  renderBoardOfRegents();
   runSearch();
 
   // Support direct hash navigation on load
